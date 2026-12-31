@@ -187,7 +187,12 @@ cd nextStep
 
 # Install dependencies
 npm install
+
+# Create your settings file, then add your Adzuna keys in it
+cp src/environments/environment.example.ts src/environments/environment.development.ts
 ```
+
+Demo account: `demo@example.com` / `demo1234`
 
 ### Running the Application
 
@@ -283,6 +288,8 @@ Environment files are located in `src/environments/`:
 | ---------------- | ---------------------------------- |
 | `jsonServerUrl`  | json-server base URL (default: `http://localhost:3000`) |
 | `adzouna`        | Adzuna API base URL                |
+| `adzunaAppId`    | Your Adzuna application ID         |
+| `adzunaAppKey`   | Your Adzuna application key        |
 | `arbetNow`       | Arbeit Now API URL (reserved)      |
 | `usaJobs`        | USAJobs API URL (reserved)         |
 

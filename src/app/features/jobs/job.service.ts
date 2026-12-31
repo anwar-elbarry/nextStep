@@ -23,8 +23,8 @@ export class JobService {
   getJobs(pathVariables: { country: string, page: number }, params: any = {}): Observable<adzounaResponse> {
 
 
-    params.app_id = '95749ce0';
-    params.app_key = 'a515d9f2db46ed9ad7144f18164a9ea1';
+    params.app_id = environment.adzunaAppId;
+    params.app_key = environment.adzunaAppKey;
 
 
     let httpParams = new HttpParams();
@@ -67,8 +67,8 @@ export class JobService {
   }
 
   getJob(id: string, pathVariables: { country: string, page: number }, params: any = {}): Observable<JobModel> {
-    params.app_id = '95749ce0';
-    params.app_key = 'a515d9f2db46ed9ad7144f18164a9ea1';
+    params.app_id = environment.adzunaAppId;
+    params.app_key = environment.adzunaAppKey;
 
 
     let httpParams = new HttpParams();

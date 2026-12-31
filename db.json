@@ -2,17 +2,17 @@
   "users": [
     {
       "id": "dc59",
-      "firstName": "Abderrahim",
-      "lastName": "El barry",
-      "email": "elbarryanwar37@example.com",
-      "password": "Jppp5734"
+      "firstName": "Demo",
+      "lastName": "User",
+      "email": "demo@example.com",
+      "password": "demo1234"
     },
     {
       "id": "2c6b",
-      "firstName": "anass",
-      "lastName": "latifi",
-      "email": "anass@gmail.com",
-      "password": "anass@gmail.com"
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "test@example.com",
+      "password": "demo1234"
     }
   ],
   "favoritesOffers": [
@@ -73,9 +73,9 @@
       "title": "House Parents - Relocation to Hershey, PA Required",
       "company": "Milton Hershey School",
       "location": "Geneva, Ontario County",
-      "url": "https://www.adzuna.com/land/ad/5428708399?se=jsXhulwL8RGnuMGs4_snbA&utm_medium=api&utm_source=95749ce0&v=771E27515EB26EEE15564BA579ACA26839C90562",
+      "url": "https://www.adzuna.com/land/ad/5428708399",
       "status": "rejected",
-      "notes": "awdiiii\n",
+      "notes": "",
       "id": "91c0"
     },
     {
@@ -85,7 +85,7 @@
       "title": "Senior Full Stack Developer Javascript (Node/React)",
       "company": "Rule14",
       "location": "Santa Monica, Los Angeles County",
-      "url": "https://www.adzuna.com/land/ad/5616775634?se=1mKhr8YM8RG1jZ7dBKdDNw&utm_medium=api&utm_source=95749ce0&v=259424190E0CFE9ACD006F845AD1CC7882365586",
+      "url": "https://www.adzuna.com/land/ad/5616775634",
       "status": "pending",
       "notes": "",
       "id": "6bb4"
@@ -98,7 +98,7 @@
       "title": "Senior Full Stack Developer Javascript (Node/React)",
       "company": "Rule14",
       "location": "Santa Monica, Los Angeles County",
-      "url": "https://www.adzuna.com/land/ad/5616775634?se=PI9jS8cM8RGqkLdYEfbDfA&utm_medium=api&utm_source=95749ce0&v=259424190E0CFE9ACD006F845AD1CC7882365586",
+      "url": "https://www.adzuna.com/land/ad/5616775634",
       "status": "pending",
       "notes": ""
     }

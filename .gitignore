@@ -41,5 +41,6 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
-src/environments
+src/environments/*
+!src/environments/environment.example.ts
 db.json
